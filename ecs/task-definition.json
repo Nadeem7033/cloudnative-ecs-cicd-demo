@@ -1,0 +1,20 @@
+{
+  "family": "cloudnative-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "256",
+  "memory": "512",
+  "containerDefinitions": [
+    {
+      "name": "cloudnative-container",
+      "image": "<ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/cloudnative-ecs-repo:latest",
+      "portMappings": [
+        {
+          "containerPort": 3000,
+          "protocol": "tcp"
+        }
+      ],
+      "essential": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud-Native App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+    <header>
+        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo" class="logo">
+        <h1>Welcome to My Cloud-Native Website!</h1>
+    </header>
+
+    <main>
+        <p>This website is running on AWS ECS Fargate.</p>
+        <button onclick="showMessage()">Click Me</button>
+    </main>
+
+    <footer>
+        <p>© 2026 Cloud-Native CI/CD Demo</p>
+    </footer>
+</body>
+</html>
